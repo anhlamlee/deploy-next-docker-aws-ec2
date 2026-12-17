@@ -9,7 +9,7 @@ describe('Intro Component', () => {
 
   it('contains the main heading text', () => {
     const { getByText } = render(<Intro />);
-    const heading = getByText('olala');
+    const heading = getByText('test');
     expect(heading).toBeTruthy();
   });
 
